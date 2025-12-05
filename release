@@ -1,0 +1,8 @@
+# UI : https://central.sonatype.com/publishing/deployments
+# Wiki: https://central.sonatype.org/publish/publish-portal-ossrh-staging-api/
+#
+# deploy without tagging: mvn deploy -DperformRelease
+# mvn release:clean javadoc:javadoc release:prepare release:perform
+
+mvn release:perform -P sign
+
